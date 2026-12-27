@@ -43,7 +43,7 @@ import Data.Function (id)
 import Data.Integer
 import Data.Map (Map, fromList, lookup)
 import Data.Maybe (Maybe)
-import Data.String
+import Data.String (String)
 
 -- | JSON number: exact integer or IEEE float.
 data Number = NumInteger Integer | NumDouble Double

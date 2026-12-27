@@ -48,7 +48,7 @@ import Data.List hiding (lookup, singleton)
 import Data.Maybe
 import Data.Num
 import Data.Ord
-import Data.String hiding (pack, unpack, length, take, drop, isPrefixOf, isSuffixOf)
+import Data.String (String)
 import Data.String.Encoding (decodeUtf8, encodeUtf8)
 import Data.ByteString (ByteString)
 import Data.JSON.Types

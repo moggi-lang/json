@@ -15,7 +15,7 @@ import Data.List hiding (lookup, singleton)
 import Data.Map (Map, fromList, lookup, keys, toList)
 import Data.Maybe
 import Data.Semigroup
-import Data.String hiding (length, take, drop, isPrefixOf, isSuffixOf)
+import Data.String (String)
 import Data.Tuple (fst, snd)
 import Moggi.Generics
 import Data.JSON.Types
